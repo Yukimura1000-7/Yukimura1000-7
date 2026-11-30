@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets" alt="Маслов Глеб — C#, .NET, Java, Flutter" width="100%">
+  <img src="assets/banner.svg" alt="Маслов Глеб — C#, .NET, Java, Flutter" width="100%">
 </div>
 
 <div align="center">
