@@ -4,9 +4,9 @@
 
 <div align="center">
   <a href="https://github.com/Yukimura1000-7"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-Yukimura1000--7-101A2D?style=for-the-badge&logo=github&logoColor=E6EDF7"></a>
+  <a href="https://t.me/glebfromastraa"><img alt="Telegram" src="https://img.shields.io/badge/Telegram-@glebfromastraa-101A2D?style=for-the-badge&logo=telegram&logoColor=26A5E4"></a>
   <a href="mailto:maslovgleb044@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-написать-101A2D?style=for-the-badge&logo=gmail&logoColor=EA4335"></a>
   <img alt="Москва" src="https://img.shields.io/badge/Москва-101A2D?style=for-the-badge&logo=googlemaps&logoColor=22D3EE">
-  <img alt="Просмотры профиля" src="https://komarev.com/ghpvc/?username=Yukimura1000-7&style=for-the-badge&color=8B5CF6&label=ПРОСМОТРЫ">
 </div>
 
 <br>
@@ -64,22 +64,26 @@ annotation processor.
 ## 📈 Статистика
 
 <div align="center">
-  <a href="https://github.com/Yukimura1000-7"><img width="52.9%" src="https://github-readme-stats.vercel.app/api?username=Yukimura1000-7&show_icons=true&hide=prs,issues&hide_border=true&card_width=410&bg_color=0B1220&title_color=A78BFA&icon_color=22D3EE&text_color=B7C6DD&ring_color=8B5CF6" alt="Статистика GitHub"></a><a href="https://github.com/Yukimura1000-7?tab=repositories"><img width="45.1%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Yukimura1000-7&layout=compact&langs_count=6&exclude_repo=clone&hide_border=true&card_width=410&bg_color=0B1220&title_color=A78BFA&text_color=B7C6DD" alt="Основные языки"></a>
+  <a href="https://github.com/Yukimura1000-7"><img width="52.9%" src="https://github-readme-stats.vercel.app/api?username=Yukimura1000-7&show_icons=true&hide=prs,issues&hide_border=true&disable_animations=true&card_width=410&bg_color=0B1220&title_color=A78BFA&icon_color=22D3EE&text_color=B7C6DD&ring_color=8B5CF6" alt="Статистика GitHub"></a><a href="https://github.com/Yukimura1000-7?tab=repositories"><img width="45.1%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Yukimura1000-7&layout=compact&langs_count=6&exclude_repo=clone&hide_border=true&disable_animations=true&card_width=410&bg_color=0B1220&title_color=A78BFA&text_color=B7C6DD" alt="Основные языки"></a>
 </div>
 
 <div align="center">
-  <img width="66%" src="https://github-readme-streak-stats.herokuapp.com?user=Yukimura1000-7&hide_border=true&background=0B1220&ring=8B5CF6&fire=22D3EE&currStreakNum=E6EDF7&currStreakLabel=A78BFA&sideNums=E6EDF7&sideLabels=B7C6DD&dates=74869F" alt="Серия коммитов">
+  <img width="66%" src="https://github-readme-streak-stats.herokuapp.com?user=Yukimura1000-7&hide_border=true&disable_animations=true&background=0B1220&ring=8B5CF6&fire=22D3EE&currStreakNum=E6EDF7&currStreakLabel=A78BFA&sideNums=E6EDF7&sideLabels=B7C6DD&dates=74869F" alt="Серия коммитов">
 </div>
 
 ## 📬 Контакты
 
-Открыт к стажировкам, пет-проектам и коллаборациям — пишите, отвечаю быстро.
+Открыт к стажировкам, пет-проектам и коллаборациям. Быстрее всего — в Telegram,
+отвечаю быстро.
 
 <p>
+  <a href="https://t.me/glebfromastraa"><img alt="Telegram @glebfromastraa" src="https://img.shields.io/badge/@glebfromastraa-101A2D?style=flat-square&logo=telegram&logoColor=26A5E4"></a>
   <a href="mailto:maslovgleb044@gmail.com"><img alt="Email" src="https://img.shields.io/badge/maslovgleb044%40gmail.com-101A2D?style=flat-square&logo=gmail&logoColor=EA4335"></a>
   <a href="https://github.com/Yukimura1000-7"><img alt="GitHub" src="https://img.shields.io/badge/Yukimura1000--7-101A2D?style=flat-square&logo=github&logoColor=E6EDF7"></a>
 </p>
 
 <div align="center">
   <sub>Сначала заставь работать — потом сделай красиво.</sub>
+  <br><br>
+  <img alt="Просмотры профиля" src="https://komarev.com/ghpvc/?username=Yukimura1000-7&style=flat-square&color=8B5CF6&label=views">
 </div>
