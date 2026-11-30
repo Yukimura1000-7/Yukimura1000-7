@@ -57,10 +57,10 @@
       <rect x="64" y="186" width="124" height="3" rx="1.5" fill="url(#accent)"/>
 
       <text x="64" y="224" font-family="-apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif"
-            font-size="19" font-weight="500" fill="#B7C6DD">Java · C# · TypeScript</text>
+            font-size="19" font-weight="500" fill="#B7C6DD">C# / .NET · Java · Flutter</text>
 
       <text x="64" y="252" font-family="-apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif"
-            font-size="13.5" fill="#7A8DA8">Москва · алгоритмы, ООП и веб-приложения</text>
+            font-size="13.5" fill="#7A8DA8">Москва · бэкенд, мобильные клиенты, Java</text>
     </g>
 
     <!-- правая часть: терминал -->
@@ -81,11 +81,11 @@
 
         <text x="722" y="148" fill="#34D399">$</text>
         <text x="738" y="148" fill="#D6E2F5">stack</text>
-        <text x="806" y="148" fill="#E6EDF7">Java · TypeScript</text>
+        <text x="806" y="148" fill="#E6EDF7">C# · Java · Dart</text>
 
         <text x="722" y="176" fill="#34D399">$</text>
         <text x="738" y="176" fill="#D6E2F5">focus</text>
-        <text x="806" y="176" fill="#E6EDF7">algorithms &amp; web</text>
+        <text x="806" y="176" fill="#E6EDF7">backend &amp; mobile</text>
 
         <text x="722" y="204" fill="#34D399">$</text>
         <text x="738" y="204" fill="#D6E2F5">status</text>
